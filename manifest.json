@@ -1,0 +1,20 @@
+{
+  "id": "morz-pinout",
+  "name": "Pinout Preview",
+  "nameI18n": {
+    "zh": "针脚配置预览"
+  },
+  "version": "0.1.0",
+  "description": "Render aviation connector / D-Sub / RJ45 pinout diagrams from `pin` code blocks using a text DSL",
+  "descriptionI18n": {
+    "zh": "在 `pin` 代码块里用文本 DSL 描述航空插头、D-Sub、RJ45 的逐针定义，实时渲染针脚视图、功能引线与接线表"
+  },
+  "category": "visualization",
+  "author": "WorkBuddy (Morz native port)",
+  "sdk": 1,
+  "main": "main.js",
+  "minAppVersion": "0.3.21",
+  "styles": "styles.css",
+  "icon": "icon.svg",
+  "permissions": []
+}

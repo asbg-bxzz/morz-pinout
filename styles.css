@@ -1,0 +1,106 @@
+/* morz-pinout — ```pin 代码块预览样式
+   颜色 / 圆角 / 字号全部取宿主令牌：--ui-*（v1.30 界面契约）+ --mz-*（几何/字号），
+   旧宿主回退到 Obsidian 别名。不覆盖 --mz-*，不写死语义色。 */
+
+.mz-pin {
+  margin: 8px 0;
+  padding: 12px 14px;
+  background: var(--ui-panel, var(--background-secondary, #f6f7f9));
+  border: 1px solid var(--ui-border, var(--background-modifier-border, #d9dee5));
+  border-radius: var(--mz-radius-md, 8px);
+  color: var(--ui-text, var(--text-normal, #1f2328));
+  font-family: var(--font-interface, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif);
+  font-size: var(--mz-font-sm, 13px);
+  line-height: 1.55;
+}
+
+.mz-pin-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  font-size: var(--mz-font-md, 14px);
+  font-weight: 600;
+  color: var(--ui-strong, var(--text-normal, #111827));
+  margin-bottom: 4px;
+}
+
+.mz-pin-title-meta {
+  font-size: var(--mz-font-xs, 12px);
+  font-weight: 400;
+  color: var(--ui-text, var(--text-muted, #6b7280));
+  opacity: 0.72;
+}
+
+/* 针脚视图区：盒内保持白底纸面，保证原理图线条在深浅主题下都可读 */
+.mz-pin-views {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 8px;
+  overflow-x: auto;
+}
+
+.mz-pin-views svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  background: #ffffff;
+  border-radius: var(--mz-radius-sm, 6px);
+}
+
+/* 接线表 */
+.mz-pin-table-wrap {
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.mz-pin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--mz-font-xs, 12px);
+  color: var(--ui-text, var(--text-normal, #1f2328));
+}
+
+.mz-pin-table th,
+.mz-pin-table td {
+  padding: 4px 10px;
+  border: 1px solid var(--ui-border, var(--background-modifier-border, #d9dee5));
+  text-align: left;
+  white-space: nowrap;
+}
+
+.mz-pin-table thead th {
+  font-weight: 600;
+  color: var(--ui-strong, var(--text-normal, #111827));
+  background: var(--ui-hover, var(--background-modifier-hover, rgba(127, 127, 127, 0.08)));
+}
+
+.mz-pin-table tbody tr:hover {
+  background: var(--ui-hover, var(--background-modifier-hover, rgba(127, 127, 127, 0.06)));
+}
+
+.mz-pin-swatch {
+  display: inline-block;
+  box-sizing: border-box;
+  width: 10px;
+  height: 10px;
+  margin-right: 4px;
+  vertical-align: middle;
+  border: 1px solid var(--ui-border, rgba(127, 127, 127, 0.45));
+  border-radius: 2px;
+}
+
+/* 解析 / 型号错误提示 */
+.mz-pin-errors {
+  padding: 8px 12px;
+  border-color: var(--color-red, var(--ui-danger, #d93025));
+  color: var(--color-red, var(--ui-danger, #d93025));
+  font-size: var(--mz-font-xs, 12px);
+}
+
+.mz-pin-error + .mz-pin-error {
+  margin-top: 2px;
+}

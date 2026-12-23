@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Pinout Preview">
+  <rect x="4" y="4" width="120" height="120" rx="24" fill="#1e293b"/>
+  <circle cx="64" cy="64" r="42" fill="#334155" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="64" cy="64" r="30" fill="#0f172a" stroke="#64748b" stroke-width="2"/>
+  <g fill="#38bdf8">
+    <circle cx="50" cy="50" r="4.5"/>
+    <circle cx="64" cy="50" r="4.5"/>
+    <circle cx="78" cy="50" r="4.5"/>
+    <circle cx="50" cy="64" r="4.5"/>
+    <circle cx="78" cy="64" r="4.5"/>
+    <circle cx="50" cy="78" r="4.5"/>
+    <circle cx="64" cy="78" r="4.5"/>
+    <circle cx="78" cy="78" r="4.5"/>
+  </g>
+  <circle cx="64" cy="64" r="5" fill="#f59e0b"/>
+  <path d="M20 108h88" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+</svg>
